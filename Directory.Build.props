@@ -1,0 +1,25 @@
+<Project>
+	<PropertyGroup>
+		<TargetFramework>netstandard2.0</TargetFramework>
+		<LangVersion>12.0</LangVersion>
+		<Nullable>enable</Nullable>
+		<ImplicitUsings>enable</ImplicitUsings>
+
+		<VersionPrefix>1.1</VersionPrefix>
+		<VersionSufix>rc-1</VersionSufix>
+		
+		<Version>$(VersionPrefix)</Version>
+		<FileVersion>$(VersionPrefix)</FileVersion>
+		<AssemblyVersion>$(VersionPrefix)</AssemblyVersion>
+		<InformationalVersion Condition="'$(VersionSufix)' == ''">$(VersionPrefix)</InformationalVersion>
+		<InformationalVersion Condition="'$(VersionSufix)' != ''">$(VersionPrefix)-$(VersionSufix)</InformationalVersion>
+
+		<Authors>Hamed Bonakdar</Authors>
+		<CompanyName>Tizpusoft</CompanyName>
+		<Copyright>© $(CompanyName) $([System.DateTime]::UtcNow.Year) - All Rights Reserved</Copyright>
+		<AssemblyTitleSufix>$([System.DateTime]::UtcNow.ToString(yyyy-MM-dd HH:mm:ss))</AssemblyTitleSufix>
+		<Product>Tizpusoft ServiceSimulator</Product>
+		
+		<RootNamespace>ServiceSimulator</RootNamespace>
+	</PropertyGroup>
+</Project>

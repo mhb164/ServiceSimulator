@@ -1,24 +1,16 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-	<LangVersion>12.0</LangVersion>
-    <TargetFramework>netstandard2.0</TargetFramework>
-    <Nullable>enable</Nullable>
 	<AssemblyName>ServiceSimulator.Middleware</AssemblyName>
-	<Version>1.1</Version>
-	<AssemblyVersion>$(Version)</AssemblyVersion>
-	<FileVersion>${Version}</FileVersion>
-	<RootNamespace>ServiceSimulator</RootNamespace>
-	<Title>$(PackageId)</Title>
-	<Authors>Hamed Bonakdar</Authors>
-	<Copyright>Hamed Bonakdar (mhb164)</Copyright>
+	<AssemblyTitle>$(AssemblyName) $(AssemblyTitleSufix)</AssemblyTitle>
 	<RepositoryUrl>https://github.com/mhb164/ServiceSimulator</RepositoryUrl>
 	<PackageProjectUrl>https://github.com/mhb164/ServiceSimulator</PackageProjectUrl>
 	<PackageReadmeFile>README.md</PackageReadmeFile>
 	<PackageLicenseFile>LICENSE.txt</PackageLicenseFile>
-	<GeneratePackageOnBuild>true</GeneratePackageOnBuild>
 	<PackageId>ServiceSimulator</PackageId>
 	<PackageTags>ServiceSimulator</PackageTags>
+	<GeneratePackageOnBuild>true</GeneratePackageOnBuild>
+	<Title>$(PackageId)</Title>
   </PropertyGroup>
 
   <ItemGroup>
