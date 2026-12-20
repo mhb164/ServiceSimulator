@@ -1,18 +1,19 @@
 <Project>
 	<PropertyGroup>
 		<TargetFramework>netstandard2.0</TargetFramework>
-		<LangVersion>12.0</LangVersion>
+		<LangVersion>15.0</LangVersion>
 		<Nullable>enable</Nullable>
 		<ImplicitUsings>enable</ImplicitUsings>
 
-		<VersionPrefix>1.1</VersionPrefix>
-		<VersionSufix>rc-1</VersionSufix>
-		
-		<Version>$(VersionPrefix)</Version>
-		<FileVersion>$(VersionPrefix)</FileVersion>
-		<AssemblyVersion>$(VersionPrefix)</AssemblyVersion>
-		<InformationalVersion Condition="'$(VersionSufix)' == ''">$(VersionPrefix)</InformationalVersion>
-		<InformationalVersion Condition="'$(VersionSufix)' != ''">$(VersionPrefix)-$(VersionSufix)</InformationalVersion>
+		<DotNetMajorVersion>11</DotNetMajorVersion>
+		<DotNetBuildVersion>1</DotNetBuildVersion>
+
+		<Version>$(DotNetMajorVersion).2.$(DotNetBuildVersion)</Version>
+		<FileVersion>$(Version)</FileVersion>
+		<VersionSufix>rc-2</VersionSufix>
+		<InformationalVersion Condition="'$(VersionSufix)' == ''">$(Version)</InformationalVersion>
+		<InformationalVersion Condition="'$(VersionSufix)' != ''">$(Version)-$(VersionSufix)</InformationalVersion>
+		<IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
 
 		<Authors>Hamed Bonakdar</Authors>
 		<CompanyName>Tizpusoft</CompanyName>
